@@ -1,0 +1,28 @@
+{
+  "stress": {
+    "n": 64,
+    "full": 51,
+    "metric_only": 50,
+    "indexed_captions": 51,
+    "revenue_n": 48,
+    "revenue_own": 37,
+    "swap_n": 96,
+    "revenue_swapped": 77,
+    "successful_with_statement": 41,
+    "separate_caption_in_hits": 0,
+    "statements_with_attached_scale": 41
+  },
+  "final": {
+    "n": 32,
+    "full": 15,
+    "metric_only": 18,
+    "indexed_captions": 16,
+    "revenue_n": 24,
+    "revenue_own": 7,
+    "swap_n": 48,
+    "revenue_swapped": 17,
+    "successful_with_statement": 15,
+    "separate_caption_in_hits": 0,
+    "statements_with_attached_scale": 15
+  }
+}

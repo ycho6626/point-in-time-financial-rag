@@ -1,0 +1,196 @@
+{
+  "methods": {
+    "bm25": {
+      "n": 64,
+      "hit@1": 1,
+      "recall@5": 0.0312,
+      "complete@5": 1,
+      "violations": 0
+    },
+    "dense": {
+      "n": 64,
+      "hit@1": 1,
+      "recall@5": 0.0938,
+      "complete@5": 5,
+      "violations": 0
+    },
+    "hybrid": {
+      "n": 64,
+      "hit@1": 3,
+      "recall@5": 0.1484,
+      "complete@5": 7,
+      "violations": 0
+    },
+    "rerank": {
+      "n": 64,
+      "hit@1": 2,
+      "recall@5": 0.1719,
+      "complete@5": 8,
+      "violations": 0
+    },
+    "period": {
+      "n": 64,
+      "hit@1": 3,
+      "recall@5": 0.1328,
+      "complete@5": 6,
+      "violations": 0
+    },
+    "rows": {
+      "n": 64,
+      "hit@1": 22,
+      "recall@5": 0.4297,
+      "complete@5": 23,
+      "violations": 0
+    },
+    "period_rerank": {
+      "n": 64,
+      "hit@1": 6,
+      "recall@5": 0.2891,
+      "complete@5": 12,
+      "violations": 0
+    },
+    "fixed_1": {
+      "n": 64,
+      "hit@1": 2,
+      "recall@5": 0.3359,
+      "complete@5": 18,
+      "violations": 0
+    },
+    "fixed_2": {
+      "n": 64,
+      "hit@1": 2,
+      "recall@5": 0.4766,
+      "complete@5": 30,
+      "violations": 0
+    },
+    "fixed_3": {
+      "n": 64,
+      "hit@1": 2,
+      "recall@5": 0.5,
+      "complete@5": 32,
+      "violations": 0
+    },
+    "fixed_4": {
+      "n": 64,
+      "hit@1": 2,
+      "recall@5": 0.6172,
+      "complete@5": 37,
+      "violations": 0
+    },
+    "field": {
+      "n": 64,
+      "hit@1": 22,
+      "recall@5": 0.8281,
+      "complete@5": 51,
+      "violations": 0
+    }
+  },
+  "delta_complete_vs_bm25_with_95pct_interval": {
+    "dense": [
+      0.0625,
+      0.0,
+      0.1406
+    ],
+    "hybrid": [
+      0.0938,
+      0.0312,
+      0.1719
+    ],
+    "rerank": [
+      0.1094,
+      0.0156,
+      0.2188
+    ],
+    "period": [
+      0.0781,
+      0.0312,
+      0.1406
+    ],
+    "rows": [
+      0.3438,
+      0.1719,
+      0.5156
+    ],
+    "period_rerank": [
+      0.1719,
+      0.0625,
+      0.2812
+    ],
+    "fixed_1": [
+      0.2656,
+      0.125,
+      0.4219
+    ],
+    "fixed_2": [
+      0.4531,
+      0.2344,
+      0.6875
+    ],
+    "fixed_3": [
+      0.4844,
+      0.25,
+      0.7344
+    ],
+    "fixed_4": [
+      0.5625,
+      0.3594,
+      0.7656
+    ],
+    "field": [
+      0.7812,
+      0.6719,
+      0.875
+    ]
+  },
+  "swap_control": {
+    "bm25": {
+      "complete": 2,
+      "trials": 192
+    },
+    "dense": {
+      "complete": 9,
+      "trials": 192
+    },
+    "hybrid": {
+      "complete": 10,
+      "trials": 192
+    },
+    "rerank": {
+      "complete": 9,
+      "trials": 192
+    },
+    "period": {
+      "complete": 7,
+      "trials": 192
+    },
+    "rows": {
+      "complete": 27,
+      "trials": 192
+    },
+    "period_rerank": {
+      "complete": 22,
+      "trials": 192
+    },
+    "fixed_1": {
+      "complete": 54,
+      "trials": 192
+    },
+    "fixed_2": {
+      "complete": 90,
+      "trials": 192
+    },
+    "fixed_3": {
+      "complete": 96,
+      "trials": 192
+    },
+    "fixed_4": {
+      "complete": 111,
+      "trials": 192
+    },
+    "field": {
+      "complete": 127,
+      "trials": 192
+    }
+  },
+  "passages": 1128
+}

@@ -1,0 +1,33 @@
+issuer,period,as_of,tool,question,expected
+CRM,2025Q1,2024-05-30,guidance,Find the original revenue projection for this quarter.,9120 9170
+CRM,2025Q1,2024-05-30,actual,What level of revenue did Salesforce achieve?,9133
+CRM,2025Q1,2024-05-30,compare,How did revenue compare with the midpoint of the initial guide?,-12
+CRM,2025Q1,2024-05-30,operating,Find reported operating income in the consolidated statement.,1709
+CRM,2025Q2,2024-08-29,guidance,Which sales range did management issue?,9200 9250
+CRM,2025Q2,2024-08-29,actual,Report the precise quarterly top line.,9325
+CRM,2025Q2,2024-08-29,compare,Was revenue above or below the guidance midpoint and by how much?,100
+CRM,2025Q2,2024-08-29,operating,How large was quarterly income from operations?,1783
+CRM,2025Q3,2024-12-04,guidance,What was the revenue outlook at the prior release?,9310 9360
+CRM,2025Q3,2024-12-04,actual,Give total revenues in USD.,9444
+CRM,2025Q3,2024-12-04,compare,Calculate sales less the center of the earlier forecast.,109
+CRM,2025Q3,2024-12-04,operating,What was GAAP operating profit for the quarter?,1893
+CRM,2025Q4,2025-02-27,guidance,What lower and upper bounds did Salesforce give for sales?,9900 10100
+CRM,2025Q4,2025-02-27,actual,Find quarterly sales in the statement of operations.,9993
+CRM,2025Q4,2025-02-27,compare,Calculate the top-line gap to the outlook midpoint.,-7
+CRM,2025Q4,2025-02-27,operating,How much operating income was reported?,1820
+CRM,2026Q1,2025-05-29,guidance,Show the original quarterly revenue guidance.,9710 9760
+CRM,2026Q1,2025-05-29,actual,What were consolidated revenues?,9829
+CRM,2026Q1,2025-05-29,compare,Did Salesforce beat or miss the center of sales guidance and by how much?,94
+CRM,2026Q1,2025-05-29,operating,What was consolidated income from operations?,1942
+CRM,2026Q2,2025-09-04,guidance,What band was projected for the top line?,10110 10160
+CRM,2026Q2,2025-09-04,actual,How much did the firm report in sales?,10236
+CRM,2026Q2,2025-09-04,compare,What is the revenue difference versus the forecast midpoint?,101
+CRM,2026Q2,2025-09-04,operating,Report the GAAP operating income figure.,2332
+CRM,2026Q3,2025-12-04,guidance,Find the prior outlook for total revenues.,10240 10290
+CRM,2026Q3,2025-12-04,actual,How much revenue did the company book?,10259
+CRM,2026Q3,2025-12-04,compare,Compare realized sales to the original guidance midpoint.,-6
+CRM,2026Q3,2025-12-04,operating,What was operating profit in USD?,2188
+CRM,2026Q4,2026-02-26,guidance,Give the initial sales forecast range.,11130 11230
+CRM,2026Q4,2026-02-26,actual,Find the total revenue figure in the filing.,11201
+CRM,2026Q4,2026-02-26,compare,By how much did revenue differ from the midpoint of the original forecast?,21
+CRM,2026Q4,2026-02-26,operating,Give the reported income from operations.,1869

@@ -1,0 +1,29 @@
+issuer,period,as_of,question,accession,required_text
+AMD,2025Q2,2025-10-01,AMD Q2 2025. What was the non-GAAP gross margin?,,
+INTC,2025Q2,2025-11-05,What non-GAAP gross margin did Intel report for Q2 2025?,,
+NVDA,2026Q1,2025-06-05,NVIDIA FY26 Q1. Find the non-GAAP gross margin.,,
+AMD,2025Q2,2025-08-10,What was AMD's adjusted gross margin?,,
+AMD,2025Q2,2025-08-10,What was AMD's GAAP operating margin?,,
+TSM,2025Q1,2025-04-18,What was TSMC's operating margin?,,
+TSM,2025Q1,2025-04-18,What was TSMC's net profit margin?,,
+QCOM,2025Q4,2025-11-15,What was QCT revenue?,,
+QCOM,2025Q4,2025-11-15,What were QTL revenues?,,
+QCOM,2025Q4,2025-11-15,What was Qualcomm's IoT revenue?,,
+AMD,2025Q2,2025-08-10,What was embedded revenue?,,
+AMD,2025Q2,2025-08-10,How much revenue did AMD's client business generate?,,
+TSM,2025Q1,2025-04-18,What was the revenue in NT dollars?,,
+TSM,2025Q1,2025-04-18,How much was revenue for Q4 2024?,,
+TSM,2025Q1,2025-04-18,How much revenue did AMD report in Q1 2025?,,
+AMD,2025Q2,2025-08-10,How much did second quarter revenue grow year over year?,,
+AMZN,2025Q2,2025-08-04,What was AWS operating income?,,
+LULU,2024Q2,2024-08-30,Give the year-to-date net revenue.,,
+CRM,2026Q4,2026-02-26,How much subscription revenue did the company book?,,
+CRM,2026Q2,2025-09-04,Report non GAAP operating income.,,
+NVDA,2026Q3,2025-08-27,Quote the outlook about H20 shipments to China.,,
+AMD,2025Q3,2025-08-05,Quote the outlook on MI308 shipments to China.,,
+NVDA,2026Q3,2025-09-01,What did NVIDIA assume about shipments of H20 products to China in the outlook?,0001045810-25-000207,not assumed any H20 shipments to China
+NVDA,2026Q2,2025-08-28,Quote the results about H20 sales to China-based customers.,0001045810-25-000207,no H20 sales to China-based customers
+NVDA,2026Q2,2025-06-05,Quote the projected loss of H20 revenue in the outlook.,0001045810-25-000115,loss in H20 revenue
+AMD,2025Q3,2025-08-10,Quote the outlook on MI308 shipments to China.,0000002488-25-000106,does not include any revenue from AMD Instinct MI308
+AMD,2025Q3,2025-11-05,Quote what third quarter results included from MI308 shipments to China.,0000002488-25-000163,any revenue from shipments
+AMD,2025Q2,2025-08-10,Quote the headwinds affecting MI308 shipments in Data Center.,0000002488-25-000106,headwinds impacting AMD Instinct MI308

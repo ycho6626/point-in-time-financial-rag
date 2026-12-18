@@ -1,0 +1,23 @@
+name: Offline checks
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+      - run: uv sync --frozen --extra demo
+      - run: uv run --no-sync ruff check .
+      - run: uv run --no-sync ruff format --check .
+      - name: Run offline tests and rescore saved retrieval rankings
+        run: uv run --no-sync pytest -q -rs
+      - run: uv run --no-sync filing-lens demo
+      - run: uv run --no-sync filing-lens ask --issuer LULU --period 2024Q2 --as-of 2024-08-30 "How far was revenue below the guidance range?"
+      - run: uv run --no-sync filing-lens ask --issuer LULU --period 2024Q2 --as-of 2024-08-30 "How far was revenue from the guidance midpoint?"
+      - run: uv run --no-sync filing-lens evaluate --suite typed
+      - name: Check the saved SEC statement export
+        run: uv run --no-sync filing-lens reconcile

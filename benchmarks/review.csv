@@ -1,0 +1,15 @@
+issuer,period,as_of,question,expected,source,required_text
+LULU,2024Q2,2024-08-30,What is actual revenue minus the guidance midpoint?,-38.922,,
+LULU,2024Q2,2024-08-30,What is the guidance midpoint minus actual revenue?,38.922,,
+LULU,2024Q2,2024-08-30,Calculate the original forecast midpoint less actual sales.,38.922,,
+LULU,2024Q2,2024-06-06,What was the midpoint of the revenue forecast?,2410,,
+LULU,2024Q2,2024-08-30,What was the midpoint of the revenue forecast?,2410,,
+LULU,2024Q2,2024-08-30,What was the difference between the high and low ends of revenue guidance?,20,,
+LULU,2024Q2,2024-08-30,What was the revenue in the prior release?,decline,,
+AMD,2025Q2,2025-08-10,What was AMD gross margin in the prior release?,decline,,
+QCOM,2025Q4,2025-11-15,What was QCT revenue less handset revenue?,decline,,
+LULU,2024Q2,2024-06-06,Quote the net revenue guidance for Q2 FY2024?,quote,0001397187-24-000023:p5,$2.400 billion to $2.420 billion
+LULU,2024Q2,2024-06-06,Quote the net revenue outlook for Q2 FY2024?,quote,0001397187-24-000023:p5,$2.400 billion to $2.420 billion
+LULU,2024Q2,2024-08-30,Quote the Q2 FY2024 revenue guidance.,quote,0001397187-24-000023:p5,$2.400 billion to $2.420 billion
+LULU,2024Q2,2024-08-30,Quote the Q2 FY2024 revenue outlook.,quote,0001397187-24-000023:p5,$2.400 billion to $2.420 billion
+AMD,2025Q4,2026-02-04,Quote the reported revenue for Q4 FY2025?,quote,0000002488-26-000014:p1,Fourth quarter revenue was a record $10.3 billion

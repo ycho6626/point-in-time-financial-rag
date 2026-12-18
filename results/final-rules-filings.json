@@ -1,0 +1,14 @@
+{
+  "n": 32,
+  "matched": 32,
+  "correct": 32,
+  "withheld": 0,
+  "withheld_correct": 0,
+  "abstentions": 0,
+  "scope_declined": [],
+  "numeric_answers": 32,
+  "wrong_numeric": 0,
+  "quotations": 0,
+  "direct_lookup_answers": 32,
+  "direct_lookup_comparisons": 8
+}

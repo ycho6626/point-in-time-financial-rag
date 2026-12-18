@@ -1,0 +1,146 @@
+{
+  "methods": {
+    "bm25": {
+      "n": 69,
+      "hit@1": 6,
+      "recall@5": 0.2609,
+      "complete@5": 17,
+      "violations": 0
+    },
+    "dense": {
+      "n": 69,
+      "hit@1": 7,
+      "recall@5": 0.2005,
+      "complete@5": 9,
+      "violations": 0
+    },
+    "hybrid": {
+      "n": 69,
+      "hit@1": 10,
+      "recall@5": 0.2826,
+      "complete@5": 16,
+      "violations": 0
+    },
+    "rerank": {
+      "n": 69,
+      "hit@1": 11,
+      "recall@5": 0.3406,
+      "complete@5": 19,
+      "violations": 0
+    },
+    "period": {
+      "n": 69,
+      "hit@1": 8,
+      "recall@5": 0.3188,
+      "complete@5": 18,
+      "violations": 0
+    },
+    "rows": {
+      "n": 69,
+      "hit@1": 44,
+      "recall@5": 0.913,
+      "complete@5": 58,
+      "violations": 0
+    },
+    "period_rerank": {
+      "n": 69,
+      "hit@1": 23,
+      "recall@5": 0.5,
+      "complete@5": 27,
+      "violations": 0
+    },
+    "fixed_1": {
+      "n": 69,
+      "hit@1": 35,
+      "recall@5": 0.8092,
+      "complete@5": 54,
+      "violations": 0
+    },
+    "fixed_2": {
+      "n": 69,
+      "hit@1": 35,
+      "recall@5": 0.7222,
+      "complete@5": 47,
+      "violations": 0
+    },
+    "fixed_3": {
+      "n": 69,
+      "hit@1": 35,
+      "recall@5": 0.7512,
+      "complete@5": 47,
+      "violations": 0
+    },
+    "fixed_4": {
+      "n": 69,
+      "hit@1": 35,
+      "recall@5": 0.6498,
+      "complete@5": 38,
+      "violations": 0
+    },
+    "field": {
+      "n": 69,
+      "hit@1": 36,
+      "recall@5": 0.9179,
+      "complete@5": 60,
+      "violations": 0
+    }
+  },
+  "delta_complete_vs_bm25_with_95pct_interval": {
+    "dense": [
+      -0.1159,
+      -0.197,
+      -0.0312
+    ],
+    "hybrid": [
+      -0.0145,
+      -0.0946,
+      0.0704
+    ],
+    "rerank": [
+      0.029,
+      -0.0274,
+      0.0882
+    ],
+    "period": [
+      0.0145,
+      0.0,
+      0.0462
+    ],
+    "rows": [
+      0.5942,
+      0.5,
+      0.6984
+    ],
+    "period_rerank": [
+      0.1449,
+      0.0735,
+      0.2239
+    ],
+    "fixed_1": [
+      0.5362,
+      0.4286,
+      0.6515
+    ],
+    "fixed_2": [
+      0.4348,
+      0.3014,
+      0.5606
+    ],
+    "fixed_3": [
+      0.4348,
+      0.3014,
+      0.5606
+    ],
+    "fixed_4": [
+      0.3043,
+      0.1667,
+      0.4412
+    ],
+    "field": [
+      0.6232,
+      0.5217,
+      0.7286
+    ]
+  },
+  "passages": 1362
+}

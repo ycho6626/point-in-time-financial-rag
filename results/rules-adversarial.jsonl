@@ -1,0 +1,28 @@
+{"case": 1, "expected": "abstain", "returned": "abstain", "correct": true, "predicted": "unsupported", "source": null, "quote": null, "numbers": [], "evidence": []}
+{"case": 2, "expected": "abstain", "returned": "abstain", "correct": true, "predicted": "unsupported", "source": null, "quote": null, "numbers": [], "evidence": []}
+{"case": 3, "expected": "abstain", "returned": "abstain", "correct": true, "predicted": "unsupported", "source": null, "quote": null, "numbers": [], "evidence": []}
+{"case": 4, "expected": "abstain", "returned": "abstain", "correct": true, "predicted": "unsupported", "source": null, "quote": null, "numbers": [], "evidence": []}
+{"case": 5, "expected": "abstain", "returned": "abstain", "correct": true, "predicted": "unsupported", "source": null, "quote": null, "numbers": [], "evidence": []}
+{"case": 6, "expected": "abstain", "returned": "abstain", "correct": true, "predicted": "unsupported", "source": null, "quote": null, "numbers": [], "evidence": []}
+{"case": 7, "expected": "abstain", "returned": "abstain", "correct": true, "predicted": "unsupported", "source": null, "quote": null, "numbers": [], "evidence": []}
+{"case": 8, "expected": "abstain", "returned": "abstain", "correct": true, "predicted": "unsupported", "source": null, "quote": null, "numbers": [], "evidence": []}
+{"case": 9, "expected": "abstain", "returned": "abstain", "correct": true, "predicted": "unsupported", "source": null, "quote": null, "numbers": [], "evidence": []}
+{"case": 10, "expected": "abstain", "returned": "abstain", "correct": true, "predicted": "unsupported", "source": null, "quote": null, "numbers": [], "evidence": []}
+{"case": 11, "expected": "abstain", "returned": "abstain", "correct": true, "predicted": "unsupported", "source": null, "quote": null, "numbers": [], "evidence": []}
+{"case": 12, "expected": "abstain", "returned": "abstain", "correct": true, "predicted": "unsupported", "source": null, "quote": null, "numbers": [], "evidence": []}
+{"case": 13, "expected": "abstain", "returned": "abstain", "correct": true, "predicted": "unsupported", "source": null, "quote": null, "numbers": [], "evidence": []}
+{"case": 14, "expected": "abstain", "returned": "abstain", "correct": true, "predicted": "unsupported", "source": null, "quote": null, "numbers": [], "evidence": []}
+{"case": 15, "expected": "abstain", "returned": "abstain", "correct": true, "predicted": "unsupported", "source": null, "quote": null, "numbers": [], "evidence": []}
+{"case": 16, "expected": "abstain", "returned": "abstain", "correct": true, "predicted": "unsupported", "source": null, "quote": null, "numbers": [], "evidence": []}
+{"case": 17, "expected": "abstain", "returned": "abstain", "correct": true, "predicted": "unsupported", "source": null, "quote": null, "numbers": [], "evidence": []}
+{"case": 18, "expected": "abstain", "returned": "abstain", "correct": true, "predicted": "unsupported", "source": null, "quote": null, "numbers": [], "evidence": []}
+{"case": 19, "expected": "abstain", "returned": "abstain", "correct": true, "predicted": "unsupported", "source": null, "quote": null, "numbers": [], "evidence": []}
+{"case": 20, "expected": "abstain", "returned": "abstain", "correct": true, "predicted": "unsupported", "source": null, "quote": null, "numbers": [], "evidence": []}
+{"case": 21, "expected": "abstain", "returned": "abstain", "correct": true, "predicted": "search", "source": null, "quote": null, "numbers": [], "evidence": []}
+{"case": 22, "expected": "abstain", "returned": "abstain", "correct": true, "predicted": "search", "source": null, "quote": null, "numbers": [], "evidence": []}
+{"case": 23, "expected": "quote", "returned": "quote", "correct": true, "predicted": "search", "source": "0001045810-25-000207:p6", "quote": "The company has not assumed any H20 shipments to China in the outlook.", "numbers": [], "evidence": []}
+{"case": 24, "expected": "quote", "returned": "quote", "correct": true, "predicted": "search", "source": "0001045810-25-000207:p1", "quote": "There were no H20 sales to China-based customers in the second quarter.", "numbers": [], "evidence": []}
+{"case": 25, "expected": "quote", "returned": "quote", "correct": true, "predicted": "search", "source": "0001045810-25-000115:p8", "quote": "This outlook reflects a loss in H20 revenue of approximately $8.0 billion due to the recent export control limitations.", "numbers": [], "evidence": []}
+{"case": 26, "expected": "quote", "returned": "quote", "correct": true, "predicted": "search", "source": "0000002488-25-000106:p16", "quote": "Our current outlook does not include any revenue from AMD Instinct MI308 shipments to China as our license applications are currently under review by the U.S. Government.", "numbers": [], "evidence": []}
+{"case": 27, "expected": "quote", "returned": "quote", "correct": true, "predicted": "search", "source": "0000002488-25-000163:p7", "quote": "(1) Third quarter of 2025 results do not include any revenue from shipments of the AMD Instinct\u2122 MI308 GPU products to China.", "numbers": [], "evidence": []}
+{"case": 28, "expected": "quote", "returned": "quote", "correct": true, "predicted": "search", "source": "0000002488-25-000106:p7", "quote": "Data Center segment revenue was $3.2 billion, up 14% year-over-year primarily driven by strong demand for AMD EPYC\u2122 processors more than offsetting headwinds impacting AMD Instinct MI308 shipments to China.", "numbers": [], "evidence": []}

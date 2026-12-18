@@ -1,0 +1,50 @@
+{
+  "methods": {
+    "bm25": {
+      "n": 69,
+      "hit@1": 56,
+      "recall@5": 0.9928,
+      "complete@5": 68,
+      "violations": 0
+    },
+    "dense": {
+      "n": 69,
+      "hit@1": 32,
+      "recall@5": 0.7717,
+      "complete@5": 43,
+      "violations": 0
+    },
+    "hybrid": {
+      "n": 69,
+      "hit@1": 51,
+      "recall@5": 0.9275,
+      "complete@5": 61,
+      "violations": 0
+    },
+    "rerank": {
+      "n": 69,
+      "hit@1": 47,
+      "recall@5": 0.8913,
+      "complete@5": 54,
+      "violations": 0
+    }
+  },
+  "delta_complete_vs_bm25_with_95pct_interval": {
+    "dense": [
+      -0.3623,
+      -0.4348,
+      -0.2933
+    ],
+    "hybrid": [
+      -0.1014,
+      -0.1831,
+      -0.0365
+    ],
+    "rerank": [
+      -0.2029,
+      -0.2615,
+      -0.141
+    ]
+  },
+  "passages": 82
+}

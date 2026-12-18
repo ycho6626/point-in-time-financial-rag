@@ -1,0 +1,62 @@
+{
+  "bm25": {
+    "strict": 0,
+    "expanded": 0,
+    "comparisons": 0
+  },
+  "dense": {
+    "strict": 3,
+    "expanded": 3,
+    "comparisons": 0
+  },
+  "hybrid": {
+    "strict": 2,
+    "expanded": 2,
+    "comparisons": 0
+  },
+  "rerank": {
+    "strict": 3,
+    "expanded": 3,
+    "comparisons": 0
+  },
+  "period": {
+    "strict": 0,
+    "expanded": 0,
+    "comparisons": 0
+  },
+  "rows": {
+    "strict": 7,
+    "expanded": 7,
+    "comparisons": 0
+  },
+  "period_rerank": {
+    "strict": 5,
+    "expanded": 5,
+    "comparisons": 0
+  },
+  "fixed_1": {
+    "strict": 1,
+    "expanded": 4,
+    "comparisons": 0
+  },
+  "fixed_2": {
+    "strict": 8,
+    "expanded": 8,
+    "comparisons": 0
+  },
+  "fixed_3": {
+    "strict": 8,
+    "expanded": 8,
+    "comparisons": 0
+  },
+  "fixed_4": {
+    "strict": 8,
+    "expanded": 8,
+    "comparisons": 0
+  },
+  "field": {
+    "strict": 15,
+    "expanded": 25,
+    "comparisons": 5
+  }
+}

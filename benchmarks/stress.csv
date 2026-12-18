@@ -1,0 +1,65 @@
+issuer,period,as_of,tool,question,expected
+LULU,2024Q1,2024-06-06,guidance,What revenue interval did management forecast?,2175 2200
+LULU,2024Q1,2024-06-06,actual,What were total sales?,2208.891
+LULU,2024Q1,2024-06-06,compare,By how much did sales beat or miss the guidance midpoint?,21.391
+LULU,2024Q1,2024-06-06,operating,How much operating income did the firm report?,432.642
+LULU,2024Q2,2024-08-30,guidance,Give the original sales outlook.,2400 2420
+LULU,2024Q2,2024-08-30,actual,Find consolidated net revenue.,2371.078
+LULU,2024Q2,2024-08-30,compare,Calculate the revenue surprise against the middle of the forecast.,-38.922
+LULU,2024Q2,2024-08-30,operating,What was reported income from operations?,540.226
+LULU,2024Q3,2024-12-06,guidance,Where were the initial sales bounds?,2340 2365
+LULU,2024Q3,2024-12-06,actual,What was the precise top line in the income statement?,2396.660
+LULU,2024Q3,2024-12-06,compare,Compare actual revenue with the center of the projected range.,44.160
+LULU,2024Q3,2024-12-06,operating,Find quarterly operating profit.,490.661
+LULU,2024Q4,2025-03-28,guidance,What range did the company project for revenue?,3475 3510
+LULU,2024Q4,2025-03-28,actual,How much net sales did the company record?,3611.497
+LULU,2024Q4,2025-03-28,compare,What was the gap between sales and the forecast midpoint?,118.997
+LULU,2024Q4,2025-03-28,operating,What was GAAP operating income?,1042.168
+LULU,2025Q1,2025-06-06,guidance,What was the initial top-line guidance?,2335 2355
+LULU,2025Q1,2025-06-06,actual,Give the reported revenue from the consolidated statement.,2370.660
+LULU,2025Q1,2025-06-06,compare,Did revenue clear the midpoint of guidance and by how much?,25.660
+LULU,2025Q1,2025-06-06,operating,Give income from operations in USD.,438.625
+LULU,2025Q2,2025-09-05,guidance,What sales band did management expect?,2535 2560
+LULU,2025Q2,2025-09-05,actual,How much revenue was realized?,2525.219
+LULU,2025Q2,2025-09-05,compare,What is actual sales minus the midpoint of the original range?,-22.281
+LULU,2025Q2,2025-09-05,operating,How much did the company earn in operating profit?,523.814
+LULU,2025Q3,2025-12-12,guidance,What were the low and high ends of revenue guidance?,2470 2500
+LULU,2025Q3,2025-12-12,actual,Show total net sales for the quarter.,2565.920
+LULU,2025Q3,2025-12-12,compare,How far from the guidance midpoint was reported revenue?,80.920
+LULU,2025Q3,2025-12-12,operating,Where did operating income land?,435.886
+LULU,2025Q4,2026-03-18,guidance,Recover the projected quarterly revenue range.,3500 3585
+LULU,2025Q4,2026-03-18,actual,What is the amount of consolidated sales?,3640.801
+LULU,2025Q4,2026-03-18,compare,Calculate actual top line less the midpoint of the earlier outlook.,98.301
+LULU,2025Q4,2026-03-18,operating,Find income from operations in the quarterly statement.,812.290
+AMZN,2024Q1,2024-05-01,guidance,What range did the company project for revenue?,138000 143500
+AMZN,2024Q1,2024-05-01,actual,How much net sales did the company record?,143313
+AMZN,2024Q1,2024-05-01,compare,What was the gap between sales and the forecast midpoint?,2563
+AMZN,2024Q1,2024-05-01,operating,What was GAAP operating income?,15307
+AMZN,2024Q2,2024-08-02,guidance,What was the initial top-line guidance?,144000 149000
+AMZN,2024Q2,2024-08-02,actual,Give the reported revenue from the consolidated statement.,147977
+AMZN,2024Q2,2024-08-02,compare,Did revenue clear the midpoint of guidance and by how much?,1477
+AMZN,2024Q2,2024-08-02,operating,Give income from operations in USD.,14672
+AMZN,2024Q3,2024-11-01,guidance,What sales band did management expect?,154000 158500
+AMZN,2024Q3,2024-11-01,actual,How much revenue was realized?,158877
+AMZN,2024Q3,2024-11-01,compare,What is actual sales minus the midpoint of the original range?,2627
+AMZN,2024Q3,2024-11-01,operating,How much did the company earn in operating profit?,17411
+AMZN,2024Q4,2025-02-07,guidance,What were the low and high ends of revenue guidance?,181500 188500
+AMZN,2024Q4,2025-02-07,actual,Show total net sales for the quarter.,187792
+AMZN,2024Q4,2025-02-07,compare,How far from the guidance midpoint was reported revenue?,2792
+AMZN,2024Q4,2025-02-07,operating,Where did operating income land?,21203
+AMZN,2025Q1,2025-05-02,guidance,Recover the projected quarterly revenue range.,151000 155500
+AMZN,2025Q1,2025-05-02,actual,What is the amount of consolidated sales?,155667
+AMZN,2025Q1,2025-05-02,compare,Calculate actual top line less the midpoint of the earlier outlook.,2417
+AMZN,2025Q1,2025-05-02,operating,Find income from operations in the quarterly statement.,18405
+AMZN,2025Q2,2025-08-01,guidance,What revenue interval did management forecast?,159000 164000
+AMZN,2025Q2,2025-08-01,actual,What were total sales?,167702
+AMZN,2025Q2,2025-08-01,compare,By how much did sales beat or miss the guidance midpoint?,6202
+AMZN,2025Q2,2025-08-01,operating,How much operating income did the firm report?,19171
+AMZN,2025Q3,2025-10-31,guidance,Give the original sales outlook.,174000 179500
+AMZN,2025Q3,2025-10-31,actual,Find consolidated net revenue.,180169
+AMZN,2025Q3,2025-10-31,compare,Calculate the revenue surprise against the middle of the forecast.,3419
+AMZN,2025Q3,2025-10-31,operating,What was reported income from operations?,17422
+AMZN,2025Q4,2026-02-06,guidance,Where were the initial sales bounds?,206000 213000
+AMZN,2025Q4,2026-02-06,actual,What was the precise top line in the income statement?,213386
+AMZN,2025Q4,2026-02-06,compare,Compare actual revenue with the center of the projected range.,3886
+AMZN,2025Q4,2026-02-06,operating,Find quarterly operating profit.,24977

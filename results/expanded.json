@@ -1,0 +1,14 @@
+{
+  "seasonal": {
+    "matched": 24,
+    "midpoint_mape_pct": 1.909,
+    "last_year_mape_pct": 10.962,
+    "midpoint_wins": 23
+  },
+  "growth_adjusted": {
+    "matched": 23,
+    "midpoint_mape_pct": 1.872,
+    "baseline_mape_pct": 2.452,
+    "midpoint_wins": 14
+  }
+}

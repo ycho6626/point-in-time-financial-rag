@@ -1,0 +1,196 @@
+{
+  "methods": {
+    "bm25": {
+      "n": 32,
+      "hit@1": 0,
+      "recall@5": 0.0,
+      "complete@5": 0,
+      "violations": 0
+    },
+    "dense": {
+      "n": 32,
+      "hit@1": 2,
+      "recall@5": 0.1406,
+      "complete@5": 3,
+      "violations": 0
+    },
+    "hybrid": {
+      "n": 32,
+      "hit@1": 0,
+      "recall@5": 0.0781,
+      "complete@5": 2,
+      "violations": 0
+    },
+    "rerank": {
+      "n": 32,
+      "hit@1": 0,
+      "recall@5": 0.1094,
+      "complete@5": 3,
+      "violations": 0
+    },
+    "period": {
+      "n": 32,
+      "hit@1": 0,
+      "recall@5": 0.0,
+      "complete@5": 0,
+      "violations": 0
+    },
+    "rows": {
+      "n": 32,
+      "hit@1": 4,
+      "recall@5": 0.3438,
+      "complete@5": 7,
+      "violations": 0
+    },
+    "period_rerank": {
+      "n": 32,
+      "hit@1": 1,
+      "recall@5": 0.1875,
+      "complete@5": 5,
+      "violations": 0
+    },
+    "fixed_1": {
+      "n": 32,
+      "hit@1": 2,
+      "recall@5": 0.0469,
+      "complete@5": 1,
+      "violations": 0
+    },
+    "fixed_2": {
+      "n": 32,
+      "hit@1": 2,
+      "recall@5": 0.375,
+      "complete@5": 8,
+      "violations": 0
+    },
+    "fixed_3": {
+      "n": 32,
+      "hit@1": 2,
+      "recall@5": 0.375,
+      "complete@5": 8,
+      "violations": 0
+    },
+    "fixed_4": {
+      "n": 32,
+      "hit@1": 2,
+      "recall@5": 0.375,
+      "complete@5": 8,
+      "violations": 0
+    },
+    "field": {
+      "n": 32,
+      "hit@1": 0,
+      "recall@5": 0.5781,
+      "complete@5": 15,
+      "violations": 0
+    }
+  },
+  "delta_complete_vs_bm25_with_95pct_interval": {
+    "dense": [
+      0.0938,
+      0.0312,
+      0.1875
+    ],
+    "hybrid": [
+      0.0625,
+      0.0,
+      0.1562
+    ],
+    "rerank": [
+      0.0938,
+      0.0312,
+      0.1875
+    ],
+    "period": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "rows": [
+      0.2188,
+      0.125,
+      0.3125
+    ],
+    "period_rerank": [
+      0.1562,
+      0.0625,
+      0.2188
+    ],
+    "fixed_1": [
+      0.0312,
+      0.0,
+      0.0938
+    ],
+    "fixed_2": [
+      0.25,
+      0.25,
+      0.25
+    ],
+    "fixed_3": [
+      0.25,
+      0.25,
+      0.25
+    ],
+    "fixed_4": [
+      0.25,
+      0.25,
+      0.25
+    ],
+    "field": [
+      0.4688,
+      0.4062,
+      0.5
+    ]
+  },
+  "swap_control": {
+    "bm25": {
+      "complete": 0,
+      "trials": 96
+    },
+    "dense": {
+      "complete": 6,
+      "trials": 96
+    },
+    "hybrid": {
+      "complete": 1,
+      "trials": 96
+    },
+    "rerank": {
+      "complete": 2,
+      "trials": 96
+    },
+    "period": {
+      "complete": 1,
+      "trials": 96
+    },
+    "rows": {
+      "complete": 9,
+      "trials": 96
+    },
+    "period_rerank": {
+      "complete": 6,
+      "trials": 96
+    },
+    "fixed_1": {
+      "complete": 3,
+      "trials": 96
+    },
+    "fixed_2": {
+      "complete": 24,
+      "trials": 96
+    },
+    "fixed_3": {
+      "complete": 24,
+      "trials": 96
+    },
+    "fixed_4": {
+      "complete": 24,
+      "trials": 96
+    },
+    "field": {
+      "complete": 25,
+      "trials": 96
+    }
+  },
+  "passages": 826
+}

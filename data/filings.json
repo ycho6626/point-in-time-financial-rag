@@ -1,0 +1,524 @@
+[
+  {
+    "issuer": "TSM",
+    "cik": 1046179,
+    "accession": "0001046179-25-000004",
+    "form": "6-K",
+    "accepted": "2025-01-16T11:13:35.000Z",
+    "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617925000004/a4q24e_withguidancexfinal.htm",
+    "reported": "2024Q4"
+  },
+  {
+    "issuer": "TSM",
+    "cik": 1046179,
+    "accession": "0001046179-25-000013",
+    "form": "6-K",
+    "accepted": "2025-02-10T11:19:01.000Z",
+    "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617925000013/tsm-revenue20250210.htm",
+    "reported": null
+  },
+  {
+    "issuer": "TSM",
+    "cik": 1046179,
+    "accession": "0001046179-25-000035",
+    "form": "6-K",
+    "accepted": "2025-04-17T11:00:49.000Z",
+    "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617925000035/a1q25e_withguidancexfinal.htm",
+    "reported": "2025Q1"
+  },
+  {
+    "issuer": "TSM",
+    "cik": 1046179,
+    "accession": "0001046179-25-000082",
+    "form": "6-K",
+    "accepted": "2025-07-17T11:45:12.000Z",
+    "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617925000082/a2q25e_withguidancexfinal.htm",
+    "reported": "2025Q2"
+  },
+  {
+    "issuer": "TSM",
+    "cik": 1046179,
+    "accession": "0001046179-25-000116",
+    "form": "6-K",
+    "accepted": "2025-10-16T10:39:55.000Z",
+    "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617925000116/a3q25e_withguidancexfinal.htm",
+    "reported": "2025Q3"
+  },
+  {
+    "issuer": "TSM",
+    "cik": 1046179,
+    "accession": "0001046179-26-000008",
+    "form": "6-K",
+    "accepted": "2026-01-15T11:58:24.000Z",
+    "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000008/a4q25e_withguidancexfinal.htm",
+    "reported": "2025Q4"
+  },
+  {
+    "issuer": "AMD",
+    "cik": 2488,
+    "accession": "0000002488-25-000009",
+    "form": "8-K",
+    "accepted": "2025-02-04T21:17:17.000Z",
+    "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248825000009/q42024991.htm",
+    "reported": "2024Q4"
+  },
+  {
+    "issuer": "AMD",
+    "cik": 2488,
+    "accession": "0000002488-25-000045",
+    "form": "8-K",
+    "accepted": "2025-05-06T20:16:45.000Z",
+    "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248825000045/q12025991.htm",
+    "reported": "2025Q1"
+  },
+  {
+    "issuer": "AMD",
+    "cik": 2488,
+    "accession": "0000002488-25-000106",
+    "form": "8-K",
+    "accepted": "2025-08-05T20:16:31.000Z",
+    "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248825000106/q22025991.htm",
+    "reported": "2025Q2"
+  },
+  {
+    "issuer": "AMD",
+    "cik": 2488,
+    "accession": "0000002488-25-000163",
+    "form": "8-K",
+    "accepted": "2025-11-04T21:16:10.000Z",
+    "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248825000163/q32025991.htm",
+    "reported": "2025Q3"
+  },
+  {
+    "issuer": "AMD",
+    "cik": 2488,
+    "accession": "0000002488-26-000014",
+    "form": "8-K",
+    "accepted": "2026-02-03T21:16:18.000Z",
+    "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000014/q42025991.htm",
+    "reported": "2025Q4"
+  },
+  {
+    "issuer": "NVDA",
+    "cik": 1045810,
+    "accession": "0001045810-25-000021",
+    "form": "8-K",
+    "accepted": "2025-02-26T21:21:32.000Z",
+    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000021/q4fy25pr.htm",
+    "reported": "2025Q4"
+  },
+  {
+    "issuer": "NVDA",
+    "cik": 1045810,
+    "accession": "0001045810-25-000115",
+    "form": "8-K",
+    "accepted": "2025-05-28T20:21:30.000Z",
+    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000115/q1fy26pr.htm",
+    "reported": "2026Q1"
+  },
+  {
+    "issuer": "NVDA",
+    "cik": 1045810,
+    "accession": "0001045810-25-000207",
+    "form": "8-K",
+    "accepted": "2025-08-27T20:22:14.000Z",
+    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000207/q2fy26pr.htm",
+    "reported": "2026Q2"
+  },
+  {
+    "issuer": "NVDA",
+    "cik": 1045810,
+    "accession": "0001045810-25-000228",
+    "form": "8-K",
+    "accepted": "2025-11-19T21:20:44.000Z",
+    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000228/q3fy26pr.htm",
+    "reported": "2026Q3"
+  },
+  {
+    "issuer": "NVDA",
+    "cik": 1045810,
+    "accession": "0001045810-26-000019",
+    "form": "8-K",
+    "accepted": "2026-02-25T21:31:25.000Z",
+    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000019/q4fy26pr.htm",
+    "reported": "2026Q4"
+  },
+  {
+    "issuer": "INTC",
+    "cik": 50863,
+    "accession": "0000050863-25-000004",
+    "form": "8-K",
+    "accepted": "2025-01-30T21:13:45.000Z",
+    "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086325000004/q424_earningsrelease.htm",
+    "reported": "2024Q4"
+  },
+  {
+    "issuer": "INTC",
+    "cik": 50863,
+    "accession": "0000050863-25-000070",
+    "form": "8-K",
+    "accepted": "2025-04-24T20:05:05.000Z",
+    "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086325000070/q125_earningsrelease.htm",
+    "reported": "2025Q1"
+  },
+  {
+    "issuer": "INTC",
+    "cik": 50863,
+    "accession": "0000050863-25-000107",
+    "form": "8-K",
+    "accepted": "2025-07-24T20:04:12.000Z",
+    "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086325000107/q225_earningsrelease.htm",
+    "reported": "2025Q2"
+  },
+  {
+    "issuer": "INTC",
+    "cik": 50863,
+    "accession": "0000050863-25-000169",
+    "form": "8-K",
+    "accepted": "2025-10-23T20:10:22.000Z",
+    "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086325000169/q325earningsrelease.htm",
+    "reported": "2025Q3"
+  },
+  {
+    "issuer": "INTC",
+    "cik": 50863,
+    "accession": "0000050863-26-000009",
+    "form": "8-K",
+    "accepted": "2026-01-22T21:10:56.000Z",
+    "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000009/q425earningsrelease.htm",
+    "reported": "2025Q4"
+  },
+  {
+    "issuer": "QCOM",
+    "cik": 804328,
+    "accession": "0000804328-25-000010",
+    "form": "8-K",
+    "accepted": "2025-02-05T21:04:42.000Z",
+    "url": "https://www.sec.gov/Archives/edgar/data/804328/000080432825000010/qcom122924erex991.htm",
+    "reported": "2025Q1"
+  },
+  {
+    "issuer": "QCOM",
+    "cik": 804328,
+    "accession": "0000804328-25-000029",
+    "form": "8-K",
+    "accepted": "2025-04-30T20:04:10.000Z",
+    "url": "https://www.sec.gov/Archives/edgar/data/804328/000080432825000029/qcom033025erex991.htm",
+    "reported": "2025Q2"
+  },
+  {
+    "issuer": "QCOM",
+    "cik": 804328,
+    "accession": "0000804328-25-000044",
+    "form": "8-K",
+    "accepted": "2025-07-30T20:01:22.000Z",
+    "url": "https://www.sec.gov/Archives/edgar/data/804328/000080432825000044/qcom062925erex991.htm",
+    "reported": "2025Q3"
+  },
+  {
+    "issuer": "QCOM",
+    "cik": 804328,
+    "accession": "0000804328-25-000084",
+    "form": "8-K",
+    "accepted": "2025-11-05T21:01:12.000Z",
+    "url": "https://www.sec.gov/Archives/edgar/data/804328/000080432825000084/qcom092825erex991.htm",
+    "reported": "2025Q4"
+  },
+  {
+    "issuer": "QCOM",
+    "cik": 804328,
+    "accession": "0000804328-26-000016",
+    "form": "8-K",
+    "accepted": "2026-02-04T21:00:59.000Z",
+    "url": "https://www.sec.gov/Archives/edgar/data/804328/000080432826000016/qcom122825erex991.htm",
+    "reported": "2026Q1"
+  },
+  {
+    "issuer": "TXN",
+    "cik": 97476,
+    "accession": "0000097476-25-000003",
+    "form": "8-K",
+    "accepted": "2025-01-23T21:05:07.000Z",
+    "url": "https://www.sec.gov/Archives/edgar/data/97476/000009747625000003/q42024txnex99-eredgar.htm",
+    "reported": "2024Q4"
+  },
+  {
+    "issuer": "TXN",
+    "cik": 97476,
+    "accession": "0000097476-25-000025",
+    "form": "8-K",
+    "accepted": "2025-04-23T20:04:06.000Z",
+    "url": "https://www.sec.gov/Archives/edgar/data/97476/000009747625000025/q12025txnex99-er1.htm",
+    "reported": "2025Q1"
+  },
+  {
+    "issuer": "TXN",
+    "cik": 97476,
+    "accession": "0000097476-25-000033",
+    "form": "8-K",
+    "accepted": "2025-07-22T20:03:24.000Z",
+    "url": "https://www.sec.gov/Archives/edgar/data/97476/000009747625000033/q22025txnex99-er1.htm",
+    "reported": "2025Q2"
+  },
+  {
+    "issuer": "TXN",
+    "cik": 97476,
+    "accession": "0000097476-25-000056",
+    "form": "8-K",
+    "accepted": "2025-10-21T20:05:00.000Z",
+    "url": "https://www.sec.gov/Archives/edgar/data/97476/000009747625000056/q32025txnex99-eredgarversi.htm",
+    "reported": "2025Q3"
+  },
+  {
+    "issuer": "TXN",
+    "cik": 97476,
+    "accession": "0000097476-26-000003",
+    "form": "8-K",
+    "accepted": "2026-01-27T21:05:34.000Z",
+    "url": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000003/q42025txnex99-eredgar.htm",
+    "reported": "2025Q4"
+  },
+  {
+    "issuer": "LULU",
+    "cik": 1397187,
+    "accession": "0001397187-24-000009",
+    "form": "8-K",
+    "accepted": "2024-03-21T20:09:39.000Z",
+    "url": "https://www.sec.gov/Archives/edgar/data/1397187/000139718724000009/lulu-20240128xex991.htm",
+    "reported": "2023Q4"
+  },
+  {
+    "issuer": "LULU",
+    "cik": 1397187,
+    "accession": "0001397187-24-000023",
+    "form": "8-K",
+    "accepted": "2024-06-05T20:10:16.000Z",
+    "url": "https://www.sec.gov/Archives/edgar/data/1397187/000139718724000023/lulu-20240428xex991.htm",
+    "reported": "2024Q1"
+  },
+  {
+    "issuer": "LULU",
+    "cik": 1397187,
+    "accession": "0001397187-24-000033",
+    "form": "8-K",
+    "accepted": "2024-08-29T20:13:03.000Z",
+    "url": "https://www.sec.gov/Archives/edgar/data/1397187/000139718724000033/lulu-20240728xex991.htm",
+    "reported": "2024Q2"
+  },
+  {
+    "issuer": "LULU",
+    "cik": 1397187,
+    "accession": "0001397187-24-000040",
+    "form": "8-K",
+    "accepted": "2024-12-05T21:11:50.000Z",
+    "url": "https://www.sec.gov/Archives/edgar/data/1397187/000139718724000040/lulu-20241027xex991.htm",
+    "reported": "2024Q3"
+  },
+  {
+    "issuer": "LULU",
+    "cik": 1397187,
+    "accession": "0001397187-25-000012",
+    "form": "8-K",
+    "accepted": "2025-03-27T20:10:00.000Z",
+    "url": "https://www.sec.gov/Archives/edgar/data/1397187/000139718725000012/lulu-20250202xex991.htm",
+    "reported": "2024Q4"
+  },
+  {
+    "issuer": "LULU",
+    "cik": 1397187,
+    "accession": "0001397187-25-000026",
+    "form": "8-K",
+    "accepted": "2025-06-05T20:10:27.000Z",
+    "url": "https://www.sec.gov/Archives/edgar/data/1397187/000139718725000026/lulu-20250504xex991.htm",
+    "reported": "2025Q1"
+  },
+  {
+    "issuer": "LULU",
+    "cik": 1397187,
+    "accession": "0001397187-25-000038",
+    "form": "8-K",
+    "accepted": "2025-09-04T20:10:29.000Z",
+    "url": "https://www.sec.gov/Archives/edgar/data/1397187/000139718725000038/lulu-20250803xex991.htm",
+    "reported": "2025Q2"
+  },
+  {
+    "issuer": "LULU",
+    "cik": 1397187,
+    "accession": "0001397187-25-000054",
+    "form": "8-K",
+    "accepted": "2025-12-11T21:08:54.000Z",
+    "url": "https://www.sec.gov/Archives/edgar/data/1397187/000139718725000054/lulu-20251102xex991.htm",
+    "reported": "2025Q3"
+  },
+  {
+    "issuer": "LULU",
+    "cik": 1397187,
+    "accession": "0001397187-26-000019",
+    "form": "8-K",
+    "accepted": "2026-03-17T20:12:26.000Z",
+    "url": "https://www.sec.gov/Archives/edgar/data/1397187/000139718726000019/lulu-20260201xex991.htm",
+    "reported": "2025Q4"
+  },
+  {
+    "issuer": "AMZN",
+    "cik": 1018724,
+    "accession": "0001018724-24-000006",
+    "form": "8-K",
+    "accepted": "2024-02-01T21:06:02.000Z",
+    "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872424000006/amzn-20231231xex991.htm",
+    "reported": "2023Q4"
+  },
+  {
+    "issuer": "AMZN",
+    "cik": 1018724,
+    "accession": "0001018724-24-000081",
+    "form": "8-K",
+    "accepted": "2024-04-30T20:10:34.000Z",
+    "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872424000081/amzn-20240331xex991.htm",
+    "reported": "2024Q1"
+  },
+  {
+    "issuer": "AMZN",
+    "cik": 1018724,
+    "accession": "0001018724-24-000128",
+    "form": "8-K",
+    "accepted": "2024-08-01T20:06:02.000Z",
+    "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872424000128/amzn-20240630xex991.htm",
+    "reported": "2024Q2"
+  },
+  {
+    "issuer": "AMZN",
+    "cik": 1018724,
+    "accession": "0001018724-24-000158",
+    "form": "8-K",
+    "accepted": "2024-10-31T20:13:57.000Z",
+    "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872424000158/amzn-20240930xex991.htm",
+    "reported": "2024Q3"
+  },
+  {
+    "issuer": "AMZN",
+    "cik": 1018724,
+    "accession": "0001018724-25-000002",
+    "form": "8-K",
+    "accepted": "2025-02-06T21:09:12.000Z",
+    "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872425000002/amzn-20241231xex991.htm",
+    "reported": "2024Q4"
+  },
+  {
+    "issuer": "AMZN",
+    "cik": 1018724,
+    "accession": "0001018724-25-000034",
+    "form": "8-K",
+    "accepted": "2025-05-01T20:15:00.000Z",
+    "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872425000034/amzn-20250331xex991.htm",
+    "reported": "2025Q1"
+  },
+  {
+    "issuer": "AMZN",
+    "cik": 1018724,
+    "accession": "0001018724-25-000084",
+    "form": "8-K",
+    "accepted": "2025-07-31T20:13:17.000Z",
+    "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872425000084/amzn-20250630xex991.htm",
+    "reported": "2025Q2"
+  },
+  {
+    "issuer": "AMZN",
+    "cik": 1018724,
+    "accession": "0001018724-25-000121",
+    "form": "8-K",
+    "accepted": "2025-10-30T20:13:01.000Z",
+    "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872425000121/amzn-20250930xex991.htm",
+    "reported": "2025Q3"
+  },
+  {
+    "issuer": "AMZN",
+    "cik": 1018724,
+    "accession": "0001018724-26-000002",
+    "form": "8-K",
+    "accepted": "2026-02-05T21:25:12.000Z",
+    "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000002/amzn-20251231xex991.htm",
+    "reported": "2025Q4"
+  },
+  {
+    "issuer": "CRM",
+    "cik": 1108524,
+    "accession": "0001108524-24-000002",
+    "form": "8-K",
+    "accepted": "2024-02-28T21:04:22.000Z",
+    "url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852424000002/crm-q4fy24xexhibit991.htm",
+    "reported": "2024Q4"
+  },
+  {
+    "issuer": "CRM",
+    "cik": 1108524,
+    "accession": "0001108524-24-000007",
+    "form": "8-K",
+    "accepted": "2024-05-29T20:03:58.000Z",
+    "url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852424000007/crm-q1fy25xexhibit991.htm",
+    "reported": "2025Q1"
+  },
+  {
+    "issuer": "CRM",
+    "cik": 1108524,
+    "accession": "0001108524-24-000020",
+    "form": "8-K",
+    "accepted": "2024-08-28T20:02:42.000Z",
+    "url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852424000020/crm-q2fy25xexhibit991.htm",
+    "reported": "2025Q2"
+  },
+  {
+    "issuer": "CRM",
+    "cik": 1108524,
+    "accession": "0001108524-24-000033",
+    "form": "8-K",
+    "accepted": "2024-12-03T21:03:38.000Z",
+    "url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852424000033/crm-q3fy25xexhibit991.htm",
+    "reported": "2025Q3"
+  },
+  {
+    "issuer": "CRM",
+    "cik": 1108524,
+    "accession": "0001108524-25-000002",
+    "form": "8-K",
+    "accepted": "2025-02-26T21:03:55.000Z",
+    "url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852425000002/crm-q4fy25xexhibit991.htm",
+    "reported": "2025Q4"
+  },
+  {
+    "issuer": "CRM",
+    "cik": 1108524,
+    "accession": "0001108524-25-000027",
+    "form": "8-K",
+    "accepted": "2025-05-28T20:05:54.000Z",
+    "url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852425000027/crm-q1fy26xexhibit991.htm",
+    "reported": "2026Q1"
+  },
+  {
+    "issuer": "CRM",
+    "cik": 1108524,
+    "accession": "0001108524-25-000083",
+    "form": "8-K",
+    "accepted": "2025-09-03T20:03:27.000Z",
+    "url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852425000083/crm-q2fy26xexhibit991.htm",
+    "reported": "2026Q2"
+  },
+  {
+    "issuer": "CRM",
+    "cik": 1108524,
+    "accession": "0001108524-25-000234",
+    "form": "8-K",
+    "accepted": "2025-12-03T21:04:55.000Z",
+    "url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852425000234/crm-q3fy26xexhibit991.htm",
+    "reported": "2026Q3"
+  },
+  {
+    "issuer": "CRM",
+    "cik": 1108524,
+    "accession": "0001108524-26-000056",
+    "form": "8-K",
+    "accepted": "2026-02-25T21:03:12.000Z",
+    "url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000056/crm-q4fy26xexhibit991.htm",
+    "reported": "2026Q4"
+  }
+]

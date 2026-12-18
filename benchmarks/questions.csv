@@ -1,0 +1,88 @@
+issuer,period,as_of,tool,question,expected
+TSM,2025Q1,2025-02-15,guidance,TSM FYQ1 2025. Where did management set the revenue range?,25000 25800
+TSM,2025Q1,2026-03-01,actual,TSM FYQ1 2025. What were reported quarterly sales in US dollars?,25530
+TSM,2025Q1,2026-03-01,compare,TSM FYQ1 2025. How far was revenue from the guidance midpoint?,130
+TSM,2025Q2,2025-05-01,guidance,TSM FYQ2 2025. What was the initial top-line outlook?,28400 29200
+TSM,2025Q2,2026-03-01,actual,TSM FYQ2 2025. How much revenue did the company report?,30070
+TSM,2025Q2,2026-03-01,compare,TSM FYQ2 2025. Compare realized sales with the original revenue forecast midpoint.,1270
+TSM,2025Q3,2025-08-01,guidance,TSM FYQ3 2025. Give the low and high ends of the sales forecast.,31800 33000
+TSM,2025Q3,2026-03-01,actual,TSM FYQ3 2025. What was consolidated revenue in USD?,33100
+TSM,2025Q3,2026-03-01,compare,"TSM FYQ3 2025. Did sales exceed the center of the outlook range, and by how much?",700
+TSM,2025Q4,2025-11-01,guidance,TSM FYQ4 2025. What revenue did the firm expect for the quarter?,32200 33400
+TSM,2025Q4,2026-03-01,actual,TSM FYQ4 2025. Find the actual quarterly top line.,33730
+TSM,2025Q4,2026-03-01,compare,TSM FYQ4 2025. Calculate reported revenue less the midpoint of management guidance.,930
+AMD,2025Q1,2025-02-15,guidance,AMD FYQ1 2025. What was the initial top-line outlook?,6800 7400
+AMD,2025Q1,2026-03-01,actual,AMD FYQ1 2025. How much revenue did the company report?,7438
+AMD,2025Q1,2026-03-01,compare,AMD FYQ1 2025. Compare realized sales with the original revenue forecast midpoint.,338
+AMD,2025Q2,2025-05-10,guidance,AMD FYQ2 2025. Give the low and high ends of the sales forecast.,7100 7700
+AMD,2025Q2,2026-03-01,actual,AMD FYQ2 2025. What was consolidated revenue in USD?,7685
+AMD,2025Q2,2026-03-01,compare,"AMD FYQ2 2025. Did sales exceed the center of the outlook range, and by how much?",285
+AMD,2025Q3,2025-08-15,guidance,AMD FYQ3 2025. What revenue did the firm expect for the quarter?,8400 9000
+AMD,2025Q3,2026-03-01,actual,AMD FYQ3 2025. Find the actual quarterly top line.,9246
+AMD,2025Q3,2026-03-01,compare,AMD FYQ3 2025. Calculate reported revenue less the midpoint of management guidance.,546
+AMD,2025Q4,2025-11-15,guidance,AMD FYQ4 2025. Where did management set the revenue range?,9300 9900
+AMD,2025Q4,2026-03-01,actual,AMD FYQ4 2025. What were reported quarterly sales in US dollars?,10270
+AMD,2025Q4,2026-03-01,compare,AMD FYQ4 2025. How far was revenue from the guidance midpoint?,670
+NVDA,2026Q1,2025-03-10,guidance,NVDA FYQ1 2026. Give the low and high ends of the sales forecast.,42140 43860
+NVDA,2026Q1,2026-03-01,actual,NVDA FYQ1 2026. What was consolidated revenue in USD?,44062
+NVDA,2026Q1,2026-03-01,compare,"NVDA FYQ1 2026. Did sales exceed the center of the outlook range, and by how much?",1062
+NVDA,2026Q2,2025-06-10,guidance,NVDA FYQ2 2026. What revenue did the firm expect for the quarter?,44100 45900
+NVDA,2026Q2,2026-03-01,actual,NVDA FYQ2 2026. Find the actual quarterly top line.,46743
+NVDA,2026Q2,2026-03-01,compare,NVDA FYQ2 2026. Calculate reported revenue less the midpoint of management guidance.,1743
+NVDA,2026Q3,2025-09-10,guidance,NVDA FYQ3 2026. Where did management set the revenue range?,52920 55080
+NVDA,2026Q3,2026-03-01,actual,NVDA FYQ3 2026. What were reported quarterly sales in US dollars?,57006
+NVDA,2026Q3,2026-03-01,compare,NVDA FYQ3 2026. How far was revenue from the guidance midpoint?,3006
+NVDA,2026Q4,2025-12-01,guidance,NVDA FYQ4 2026. What was the initial top-line outlook?,63700 66300
+NVDA,2026Q4,2026-03-01,actual,NVDA FYQ4 2026. How much revenue did the company report?,68127
+NVDA,2026Q4,2026-03-01,compare,NVDA FYQ4 2026. Compare realized sales with the original revenue forecast midpoint.,3127
+INTC,2025Q1,2025-02-10,guidance,INTC FYQ1 2025. What revenue did the firm expect for the quarter?,11700 12700
+INTC,2025Q1,2026-03-01,actual,INTC FYQ1 2025. Find the actual quarterly top line.,12667
+INTC,2025Q1,2026-03-01,compare,INTC FYQ1 2025. Calculate reported revenue less the midpoint of management guidance.,467
+INTC,2025Q2,2025-05-10,guidance,INTC FYQ2 2025. Where did management set the revenue range?,11200 12400
+INTC,2025Q2,2026-03-01,actual,INTC FYQ2 2025. What were reported quarterly sales in US dollars?,12859
+INTC,2025Q2,2026-03-01,compare,INTC FYQ2 2025. How far was revenue from the guidance midpoint?,1059
+INTC,2025Q3,2025-08-10,guidance,INTC FYQ3 2025. What was the initial top-line outlook?,12600 13600
+INTC,2025Q3,2026-03-01,actual,INTC FYQ3 2025. How much revenue did the company report?,13653
+INTC,2025Q3,2026-03-01,compare,INTC FYQ3 2025. Compare realized sales with the original revenue forecast midpoint.,553
+INTC,2025Q4,2025-11-10,guidance,INTC FYQ4 2025. Give the low and high ends of the sales forecast.,12800 13800
+INTC,2025Q4,2026-03-01,actual,INTC FYQ4 2025. What was consolidated revenue in USD?,13674
+INTC,2025Q4,2026-03-01,compare,"INTC FYQ4 2025. Did sales exceed the center of the outlook range, and by how much?",374
+QCOM,2025Q2,2025-02-12,guidance,QCOM FYQ2 2025. Where did management set the revenue range?,10300 11200
+QCOM,2025Q2,2026-03-01,actual,QCOM FYQ2 2025. What were reported quarterly sales in US dollars?,10979
+QCOM,2025Q2,2026-03-01,compare,QCOM FYQ2 2025. How far was revenue from the guidance midpoint?,229
+QCOM,2025Q3,2025-05-10,guidance,QCOM FYQ3 2025. What was the initial top-line outlook?,9900 10700
+QCOM,2025Q3,2026-03-01,actual,QCOM FYQ3 2025. How much revenue did the company report?,10365
+QCOM,2025Q3,2026-03-01,compare,QCOM FYQ3 2025. Compare realized sales with the original revenue forecast midpoint.,65
+QCOM,2025Q4,2025-08-10,guidance,QCOM FYQ4 2025. Give the low and high ends of the sales forecast.,10300 11100
+QCOM,2025Q4,2026-03-01,actual,QCOM FYQ4 2025. What was consolidated revenue in USD?,11270
+QCOM,2025Q4,2026-03-01,compare,"QCOM FYQ4 2025. Did sales exceed the center of the outlook range, and by how much?",570
+QCOM,2026Q1,2025-11-10,guidance,QCOM FYQ1 2026. What revenue did the firm expect for the quarter?,11800 12600
+QCOM,2026Q1,2026-03-01,actual,QCOM FYQ1 2026. Find the actual quarterly top line.,12252
+QCOM,2026Q1,2026-03-01,compare,QCOM FYQ1 2026. Calculate reported revenue less the midpoint of management guidance.,52
+TSM,2025Q1,2025-02-15,update,"After the earthquake, what happened to the TSMC Q1 2025 sales outlook and gross margin forecast?",25000 25800 57 59
+TSM,2025Q1,2025-03-01,margin_guidance,What range did TSMC project for Q1 2025 gross margin?,57 59
+TSM,2025Q2,2025-05-01,margin_guidance,TSMC Q2 2025 gross profit margin outlook?,57 59
+TSM,2025Q1,2025-04-18,margin,Where did TSMC report Q1 2025 gross margin?,58.8
+AMD,2025Q2,2025-10-01,margin,AMD Q2 2025. What was the GAAP gross margin?,40
+INTC,2025Q2,2025-11-05,margin,What GAAP gross margin did Intel report for Q2 2025?,27.5
+NVDA,2026Q1,2025-06-05,margin,NVIDIA FY26 Q1. Find the GAAP gross margin.,60.5
+QCOM,2025Q4,2025-11-15,handsets,Qualcomm Q4 FY25. How much revenue did QCT handsets generate?,6961
+QCOM,2025Q3,2025-08-16,handsets,Find handset sales for QCOM third quarter FY2025,6328
+TSM,2025Q1,2025-04-17,actual,What was TSMC Q1 2025 realized revenue?,NA
+TSM,2025Q1,2025-02-10,update,Did the earthquake change TSMC sales guidance?,NA
+AMD,2025Q2,2025-08-05,compare,Did AMD beat Q2 sales guidance?,NA
+INTC,2025Q2,2025-04-24,guidance,What was Intel Q2 revenue guidance?,NA
+NVDA,2026Q4,2026-02-25,actual,Find reported Q4 2026 sales.,NA
+QCOM,2026Q1,2026-01-10,compare,Did Qualcomm sales meet guidance?,NA
+TXN,2025Q1,2025-02-01,guidance,TXN FYQ1 2025. What was the sales outlook?,3740 4060
+TXN,2025Q1,2026-03-01,actual,TXN FYQ1 2025. How much revenue did the company report?,4069
+TXN,2025Q1,2026-03-01,compare,TXN FYQ1 2025. How far was revenue from the guidance midpoint?,169
+TXN,2025Q2,2025-05-01,guidance,TXN FYQ2 2025. What was the sales outlook?,4170 4530
+TXN,2025Q2,2026-03-01,actual,TXN FYQ2 2025. How much revenue did the company report?,4448
+TXN,2025Q2,2026-03-01,compare,TXN FYQ2 2025. How far was revenue from the guidance midpoint?,98
+TXN,2025Q3,2025-08-01,guidance,TXN FYQ3 2025. What was the sales outlook?,4450 4800
+TXN,2025Q3,2026-03-01,actual,TXN FYQ3 2025. How much revenue did the company report?,4742
+TXN,2025Q3,2026-03-01,compare,TXN FYQ3 2025. How far was revenue from the guidance midpoint?,117
+TXN,2025Q4,2025-11-01,guidance,TXN FYQ4 2025. What was the sales outlook?,4220 4580
+TXN,2025Q4,2026-03-01,actual,TXN FYQ4 2025. How much revenue did the company report?,4423
+TXN,2025Q4,2026-03-01,compare,TXN FYQ4 2025. How far was revenue from the guidance midpoint?,23

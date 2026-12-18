@@ -1,0 +1,19 @@
+{
+  "n": 87,
+  "matched": 83,
+  "correct": 84,
+  "withheld": 6,
+  "withheld_correct": 6,
+  "abstentions": 9,
+  "scope_declined": [
+    61,
+    68,
+    69,
+    71
+  ],
+  "numeric_answers": 78,
+  "wrong_numeric": 0,
+  "quotations": 0,
+  "direct_lookup_answers": 56,
+  "direct_lookup_comparisons": 24
+}

@@ -1,0 +1,44 @@
+{
+  "snapshot": "earnings-v2",
+  "availability": "first UTC midnight following SEC acceptance",
+  "development_issuers": [
+    "TSM",
+    "AMD",
+    "NVDA",
+    "INTC",
+    "QCOM"
+  ],
+  "transfer_issuers": [
+    "TXN"
+  ],
+  "sha256": {
+    "benchmarks/adversarial.csv": "45f42e3515f623b88aee08fa3f140e5b642d5e971613f69449f7305d1b711f4f",
+    "benchmarks/final.csv": "4678d00047d38b6ea67811aa9b9d310203914ed9db9c0dc505f7310ef5cb47fe",
+    "benchmarks/questions.csv": "85c71d05a752843ae6346742d30a7bf116fe9cf3f5192718d49032753fc8b0a8",
+    "benchmarks/review.csv": "a63426c4aaf37eb1105a8abf4a99ac0f722e13bccdb6b9ca54dbd96d72339f59",
+    "benchmarks/scope.csv": "37c603dbbdeb8e3938ebb1e33b500c04f9aaab39d801a5f4ed0ed430aff8d501",
+    "benchmarks/stress.csv": "c3344aace4d1bfef7831130503dbaa417eead5fa82c68769ee16548ec447fda1",
+    "data/baselines.csv": "c6015b822f142b38bcdbbe4f8ec36d33efb47d746943e94de07a72b38f7d72ba",
+    "data/comparatives.csv": "1ee71798594345ff61576906cae16d7b64ae56cf87ce34b6911513ff968fcbdc",
+    "data/evidence.csv": "0d39bf8619308fde6e5939ffd4b589917502cda7f626c596325b64f434c09727",
+    "data/filings.json": "a503696ba8aad918f7545964058110a7cd0943d1ff19d11a798d7e8ae80fcda9",
+    "data/locations.csv": "d4dd40be1fc5417efb09117a49505140857bf9e92c4bbc964768f2c2dd555d6f",
+    "data/sha256.txt": "8474765ec8c6d16b28c9121223abc968c5824f1fe9118180f2919dd232a75f48",
+    "data/statement_checks.csv": "6df0305a2d0c0c63ca52bcd3ffa880c11f54e0e195ae01fbe2897cd0a29d2f62",
+    "data/statement_sources.csv": "a52ebb5df6e96e7d90fbfbb54f8d3994bda2c7abe3c54f104893e2deb6ca818b"
+  },
+  "stress_issuers": [
+    "AMZN",
+    "LULU"
+  ],
+  "final_issuers": [
+    "CRM"
+  ],
+  "supplemental_inputs": [
+    "benchmarks/scope.csv",
+    "data/baselines.csv",
+    "benchmarks/review.csv",
+    "data/comparatives.csv",
+    "data/statement_sources.csv"
+  ]
+}

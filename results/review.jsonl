@@ -1,0 +1,14 @@
+{"case": 1, "expected": "number", "returned": "number", "correct": true, "predicted": "compare", "source": null, "quote": null, "numbers": ["-38.922"], "evidence": ["0001397187-24-000023:guidance", "0001397187-24-000033:actual"]}
+{"case": 2, "expected": "number", "returned": "number", "correct": true, "predicted": "compare", "source": null, "quote": null, "numbers": ["38.922"], "evidence": ["0001397187-24-000023:guidance", "0001397187-24-000033:actual"]}
+{"case": 3, "expected": "number", "returned": "number", "correct": true, "predicted": "compare", "source": null, "quote": null, "numbers": ["38.922"], "evidence": ["0001397187-24-000023:guidance", "0001397187-24-000033:actual"]}
+{"case": 4, "expected": "number", "returned": "number", "correct": true, "predicted": "guidance", "source": null, "quote": null, "numbers": ["2410.000"], "evidence": ["0001397187-24-000023:guidance"]}
+{"case": 5, "expected": "number", "returned": "number", "correct": true, "predicted": "guidance", "source": null, "quote": null, "numbers": ["2410.000"], "evidence": ["0001397187-24-000023:guidance"]}
+{"case": 6, "expected": "number", "returned": "abstain", "correct": false, "predicted": "margin_guidance", "source": null, "quote": null, "numbers": [], "evidence": []}
+{"case": 7, "expected": "abstain", "returned": "abstain", "correct": true, "predicted": "actual", "source": null, "quote": null, "numbers": [], "evidence": []}
+{"case": 8, "expected": "abstain", "returned": "abstain", "correct": true, "predicted": "margin", "source": null, "quote": null, "numbers": [], "evidence": []}
+{"case": 9, "expected": "abstain", "returned": "abstain", "correct": true, "predicted": "operating", "source": null, "quote": null, "numbers": [], "evidence": []}
+{"case": 10, "expected": "quote", "returned": "abstain", "correct": false, "predicted": "guidance", "source": null, "quote": null, "numbers": [], "evidence": []}
+{"case": 11, "expected": "quote", "returned": "abstain", "correct": false, "predicted": "guidance", "source": null, "quote": null, "numbers": [], "evidence": []}
+{"case": 12, "expected": "quote", "returned": "abstain", "correct": false, "predicted": "guidance", "source": null, "quote": null, "numbers": [], "evidence": []}
+{"case": 13, "expected": "quote", "returned": "abstain", "correct": false, "predicted": "guidance", "source": null, "quote": null, "numbers": [], "evidence": []}
+{"case": 14, "expected": "quote", "returned": "abstain", "correct": false, "predicted": "actual", "source": null, "quote": null, "numbers": [], "evidence": []}

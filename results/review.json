@@ -1,0 +1,17 @@
+{
+  "abstain": {
+    "n": 3,
+    "correct": 3,
+    "wrong_answers": 0
+  },
+  "quote": {
+    "n": 5,
+    "correct": 0,
+    "wrong_answers": 0
+  },
+  "number": {
+    "n": 6,
+    "correct": 5,
+    "wrong_answers": 0
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "boundary_pairs": 48,
+  "below_midpoint": 5,
+  "interval": {
+    "below": 2,
+    "inside": 17,
+    "above": 29
+  },
+  "median_days": 91.0,
+  "direct_lookups": 45,
+  "matched": 48,
+  "seasonal": {
+    "matched": 21,
+    "midpoint_mape_pct": 1.97,
+    "last_year_mape_pct": 11.087,
+    "midpoint_wins": 20
+  },
+  "midpoint_mape_pct": 2.45,
+  "last_quarter_mape_pct": 10.048,
+  "midpoint_wins": 40,
+  "post_hoc": {
+    "endpoints": {
+      "n": 48,
+      "low_mape_pct": 4.388,
+      "midpoint_mape_pct": 2.45,
+      "high_mape_pct": 1.34,
+      "high_closer": 38,
+      "ties": 0
+    },
+    "semiconductors": {
+      "n": 24,
+      "low_mape_pct": 6.552,
+      "midpoint_mape_pct": 3.439,
+      "high_mape_pct": 1.754,
+      "high_closer": 20,
+      "ties": 0
+    },
+    "newer_issuers": {
+      "n": 24,
+      "low_mape_pct": 2.224,
+      "midpoint_mape_pct": 1.462,
+      "high_mape_pct": 0.926,
+      "high_closer": 18,
+      "ties": 0
+    },
+    "growth_adjusted": {
+      "matched": 12,
+      "midpoint_mape_pct": 1.581,
+      "baseline_mape_pct": 2.062,
+      "midpoint_wins": 7
+    }
+  },
+  "by_issuer": {
+    "AMD": {
+      "n": 4,
+      "midpoint_mape_pct": 5.17,
+      "high_mape_pct": 1.742,
+      "last_quarter_mape_pct": 8.256
+    },
+    "AMZN": {
+      "n": 8,
+      "midpoint_mape_pct": 1.862,
+      "high_mape_pct": 0.538,
+      "last_quarter_mape_pct": 11.788
+    },
+    "CRM": {
+      "n": 8,
+      "midpoint_mape_pct": 0.577,
+      "high_mape_pct": 0.647,
+      "last_quarter_mape_pct": 3.097
+    },
+    "INTC": {
+      "n": 4,
+      "midpoint_mape_pct": 4.677,
+      "high_mape_pct": 1.285,
+      "last_quarter_mape_pct": 5.01
+    },
+    "LULU": {
+      "n": 8,
+      "midpoint_mape_pct": 1.946,
+      "high_mape_pct": 1.592,
+      "last_quarter_mape_pct": 22.027
+    },
+    "NVDA": {
+      "n": 4,
+      "midpoint_mape_pct": 4.001,
+      "high_mape_pct": 2.081,
+      "last_quarter_mape_pct": 12.7
+    },
+    "QCOM": {
+      "n": 4,
+      "midpoint_mape_pct": 2.049,
+      "high_mape_pct": 2.398,
+      "last_quarter_mape_pct": 7.063
+    },
+    "TSM": {
+      "n": 4,
+      "midpoint_mape_pct": 2.401,
+      "high_mape_pct": 1.308,
+      "last_quarter_mape_pct": 7.852
+    },
+    "TXN": {
+      "n": 4,
+      "midpoint_mape_pct": 2.336,
+      "high_mape_pct": 1.709,
+      "last_quarter_mape_pct": 5.864
+    }
+  }
+}
